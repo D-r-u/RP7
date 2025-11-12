@@ -1,0 +1,4 @@
+python src/train.py --data ../data/gaf --backbone mobilenet_v2 --K 10 --M 15 --finetune last --epochs_ft 100
+
+
+python train.py --data ../data/gaf --backbone mobilenet_v2 --K 10 --M 15 --finetune last --epochs_ft 150 --lr 5e-4
